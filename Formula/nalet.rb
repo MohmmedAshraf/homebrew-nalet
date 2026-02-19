@@ -1,15 +1,15 @@
 class Nalet < Formula
   desc "A Valet-like dev environment manager for Node.js frameworks"
   homepage "https://github.com/MohmmedAshraf/nalet"
-  version "0.1.2"
+  version "0.1.3"
   license "MIT"
 
   if Hardware::CPU.arm?
     url "https://github.com/MohmmedAshraf/nalet/releases/download/v#{version}/nalet-aarch64-apple-darwin.tar.gz"
-    sha256 "26c77cb12b6d5535361a5f9c5e62129b3b229cdc0f6f02a15e0461dd76468614"
+    sha256 "5740c71daf3441418639c90cc055a08baa22da7afd8ed6385d9e171c0c95d21c"
   else
     url "https://github.com/MohmmedAshraf/nalet/releases/download/v#{version}/nalet-x86_64-apple-darwin.tar.gz"
-    sha256 "eeda37394ec86d5541dcc98af417e0f6aef658bf18ca421fc17048656c19330c"
+    sha256 "cf12f0a116b96cb25062090c5826c8ae144f09e448f61f2615bfdaea575f47d6"
   end
 
   depends_on :macos
